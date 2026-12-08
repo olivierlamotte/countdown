@@ -65,7 +65,7 @@ public class FlipView extends FlowPane {
 
     private static final Media ticMedia = new Media(CrunchCountdownApplication.class.getResource("wav/tic.wav").toExternalForm());
     private static final Media introMedia = new Media(CrunchCountdownApplication.class.getResource("wav/countdown.wav").toExternalForm());
-    private static final Media outroMedia = new Media(CrunchCountdownApplication.class.getResource("wav/outro.wav").toExternalForm());
+    private static final Media outroMedia = new Media(CrunchCountdownApplication.class.getResource("wav/Outro.wav").toExternalForm());
 
     private MediaPlayer ticMediaPlayer = new MediaPlayer(ticMedia);
 

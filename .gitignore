@@ -1,0 +1,9 @@
+# Sorties de build
+target/
+out/
+dist/
+
+# IDE
+.idea/
+*.iml
+.DS_Store
